@@ -10,11 +10,11 @@ HTML · CSS · JavaScript · Bootstrap · Git
 
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [HiringMine landing page](https://hakathone-hiringmine-1st.vercel.app) | My first SMIT hackathon project, built with pure HTML5 and CSS3 |
-| [Amazon clone](https://github.com/abdulqadir-shaikh/Amazone-clone) | A front-end clone of the Amazon home page |
-| [SMIT batch 18](https://github.com/abdulqadir-shaikh/Smit-batch18) | Class work from my SMIT web development course |
+| Project | What it is | Code |
+| --- | --- | --- |
+| [HiringMine landing page](https://hakathone-hiringmine-1st.vercel.app) | My first SMIT hackathon project, built with pure HTML5 and CSS3 | [Repo](https://github.com/abdulqadir-shaikh/hackathon-hiringmine-1st) |
+| [Amazon clone](https://amazone-clone-by-aqadir.vercel.app) | An Amazon website clone in HTML and CSS | [Repo](https://github.com/abdulqadir-shaikh/Amazon-clone) |
+| SMIT batch 18 | Class work from my SMIT web development course | [Repo](https://github.com/abdulqadir-shaikh/Smit-batch18) |
 
 ## Contact
 
