@@ -1,16 +1,21 @@
-## Hi there 👋
+# Abdul Qadir Shaikh
 
-<!--
-**abdulqadir-shaikh/abdulqadir-shaikh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress developer and SEO specialist from Hyderabad, Sindh, Pakistan. I'm learning the MERN stack at Saylani Mass IT Training (SMIT).
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+WordPress · On-page SEO · Keyword research · Digital marketing
+
+HTML · CSS · JavaScript · Bootstrap · Git
+
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [HiringMine landing page](https://hakathone-hiringmine-1st.vercel.app) | My first SMIT hackathon project, built with pure HTML5 and CSS3 |
+| [Amazon clone](https://github.com/abdulqadir-shaikh/Amazone-clone) | A front-end clone of the Amazon home page |
+| [SMIT batch 18](https://github.com/abdulqadir-shaikh/Smit-batch18) | Class work from my SMIT web development course |
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/abdul-qadir-shaikh-aa08b8273)
